@@ -1,3 +1,5 @@
-# IPTV Smarters Premium
+# IPTV Smarters Premium — Official Android Releases
 
-Official Android TV, Fire TV Stick, and Android Mobile APK releases.
+- **Latest Android TV, Fire TV & Mobile APK (v1.0.1)**: [Download IPTVSmartersPremium.apk](https://github.com/isNexus/iptvsmarterpremuim/releases/latest/download/IPTVSmartersPremium.apk)
+- **Always-Latest Direct Link (for Downloader)**: `https://github.com/isNexus/iptvsmarterpremuim/releases/latest/download/IPTVSmartersPremium.apk`
+- **Official Website**: https://streamingservice.store
