@@ -1,0 +1,29 @@
+name: Publish Latest APK Release
+
+on:
+  push:
+    branches: [ main ]
+    paths:
+      - "IPTVSmartersPremium.apk"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Publish IPTVSmartersPremium.apk to latest release
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          if gh release view latest >/dev/null 2>&1; then
+            gh release upload latest IPTVSmartersPremium.apk --clobber
+          else
+            gh release create latest IPTVSmartersPremium.apk \
+              --title "IPTV Smarters Premium (Latest)" \
+              --notes "Official Android TV, Fire TV Stick, Google TV & Android Mobile APK. Always-latest direct link." \
+              --latest
+          fi
